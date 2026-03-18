@@ -1,0 +1,8 @@
+# Claude internal files
+.claude/
+
+# macOS
+.DS_Store
+
+# Editor
+.vscode/
